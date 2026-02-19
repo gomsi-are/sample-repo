@@ -1,0 +1,4 @@
+Hello from sample-repo!
+
+Created by gomsi-are.
+Pushed to GitHub via GitHub CLI.
